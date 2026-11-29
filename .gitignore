@@ -1,0 +1,12 @@
+rag_env/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+*.gguf
+*.safetensors
+*.bin
+models/
+faiss_index/
+chroma_db/
